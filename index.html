@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#12151a" />
+  <meta name="description" content="ShootEm — mobile-first multiplayer arena shooter. Find a weapon, find ammo, survive. Procedural maps, weapons & characters. Works on GitHub Pages." />
+  <title>ShootEm — Find a Weapon. Survive.</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="hud-top">
+      <div id="hud-left">
+        <div id="hud-hp"><div id="hud-hp-fill"></div><span id="hud-hp-text">100</span></div>
+        <div id="hud-weapon-box">
+          <div id="hud-weapon">Fists</div>
+          <div id="hud-weapon-sub"></div>
+          <div id="hud-ammo">∞</div>
+          <div id="hud-reload" class="hidden"><div id="hud-reload-fill"></div></div>
+        </div>
+        <div id="hud-slots">
+          <button id="slot-0" class="slot active">1</button>
+          <button id="slot-1" class="slot empty">2</button>
+        </div>
+      </div>
+      <div id="hud-center">
+        <div id="hud-timer">3:00</div>
+        <div id="hud-room">SOLO</div>
+        <div id="hud-peers">🤖 Bots</div>
+        <div id="hud-score">0K / 0D</div>
+      </div>
+      <div id="hud-right">
+        <button id="btn-scores" class="icon-btn" aria-label="Scores">🏆</button>
+        <button id="btn-mute" class="icon-btn" aria-label="Sound">🔊</button>
+        <button id="btn-quality" class="icon-btn" aria-label="Quality">✨ high</button>
+        <button id="btn-pause" class="icon-btn" aria-label="Pause">☰</button>
+      </div>
+    </div>
+    <div id="kill-feed"></div>
+    <div id="scoreboard" class="hidden"><div id="scoreboard-body"></div></div>
+    <div id="hud-actions">
+      <button id="btn-switch" class="action-btn">⇄</button>
+      <button id="btn-reload" class="action-btn">⟳</button>
+    </div>
+    <div id="hud-dead" class="hidden">💀 You died — respawning…</div>
+    <div id="rotate-hint" class="hidden">🔄 Rotate your phone for a bigger view</div>
+  </div>
+
+  <!-- MENU -->
+  <div id="screen-menu" class="screen">
+    <div class="panel">
+      <h1>🔫 ShootEm</h1>
+      <p class="tagline">Spawn unarmed. <b>Find a weapon.</b> Find ammo. Survive.</p>
+      <label class="field">Your name
+        <input id="input-name" maxlength="14" placeholder="Player" autocomplete="off" />
+      </label>
+      <fieldset class="modes">
+        <label><input type="radio" name="mode" value="solo" checked /> 🤖 Solo vs Bots</label>
+        <label><input type="radio" name="mode" value="create" /> 👥 Create Room</label>
+        <label><input type="radio" name="mode" value="join" /> 🔑 Join Room</label>
+      </fieldset>
+      <label id="join-row" class="field hidden">Room code (4 letters)
+        <input id="input-room" maxlength="4" placeholder="ABCD" autocomplete="off" style="text-transform:uppercase" />
+      </label>
+      <button id="btn-start" class="primary">▶ Play</button>
+      <p id="menu-status" class="status">Procedural map · weapons · characters — no downloads.</p>
+      <p class="hint">📱 Left thumb move · Right thumb aim + fire<br/>🖥️ WASD + mouse · R reload · 1/2 switch</p>
+      <label class="check"><input type="checkbox" id="chk-assist" checked /> Aim assist (touch)</label>
+      <p class="fine">Multiplayer is peer-to-peer (WebRTC) — works on GitHub Pages with no server. Share your room code!</p>
+    </div>
+  </div>
+
+  <!-- GAME OVER -->
+  <div id="screen-over" class="screen hidden">
+    <div class="panel">
+      <h2 id="over-title">🏆 You Win!</h2>
+      <p id="over-sub" class="tagline"></p>
+      <div id="over-board"></div>
+      <button id="btn-again" class="primary">↻ Play Again</button>
+      <button id="btn-menu" class="secondary">Menu</button>
+    </div>
+  </div>
+
+  <!-- PAUSE -->
+  <div id="screen-pause" class="screen hidden">
+    <div class="panel">
+      <h2>⏸ Paused</h2>
+      <button id="btn-resume" class="primary">▶ Resume</button>
+      <button id="btn-quit" class="secondary">Quit to Menu</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
