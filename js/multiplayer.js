@@ -1,6 +1,6 @@
 // WebRTC game transport. Public WebTorrent trackers only broker peer discovery;
 // the creating browser simulates the match and validates received controls.
-const APP_ID='shootem-pixel-frontier-v1';
+const APP_ID='shootem-pixel-frontier-v2';
 const CODE_RE=/^[A-Z2-9]{6}$/;
 export function createCode(){const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';const bytes=new Uint8Array(6);crypto.getRandomValues(bytes);return [...bytes].map(n=>chars[n%chars.length]).join('');}
 export function validCode(code){return CODE_RE.test(code);}
@@ -15,7 +15,7 @@ export class MultiplayerRoom {
    else if(msg.t==='input'&&this.isHost&&this.peers.has(id))this.onInput(id,msg.input);
    else if(msg.t==='snapshot'&&!this.isHost&&id===this.hostId)this.onSnapshot(msg.state);
   });
-  this.room.onPeerJoin(id=>{this.peers.add(id);if(!this.isHost)this.send({t:'hello'},id);});
+  this.room.onPeerJoin(id=>{this.peers.add(id);if(!this.isHost)this.send({t:'hello',...this.hello},id);});
   this.room.onPeerLeave(id=>{this.peers.delete(id);this.onLeave(id);if(id===this.hostId){this.hostId=null;this.onError('Host disconnected. Return to menu and join a new room.');}});
   return this;
  }
