@@ -1,0 +1,1007 @@
+{
+  "version": 1,
+  "seed": 42,
+  "pixelScale": 1,
+  "animations": [
+    {
+      "name": "Player · Idle",
+      "path": "characters/player/idle",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_player_idle.png"
+    },
+    {
+      "name": "Player · Run",
+      "path": "characters/player/run",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_player_run.png"
+    },
+    {
+      "name": "Player · Jump",
+      "path": "characters/player/jump",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_player_jump.png"
+    },
+    {
+      "name": "Player · Fall",
+      "path": "characters/player/fall",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_player_fall.png"
+    },
+    {
+      "name": "Player · Crouch",
+      "path": "characters/player/crouch",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_player_crouch.png"
+    },
+    {
+      "name": "Player · Shoot",
+      "path": "characters/player/shoot",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_player_shoot.png"
+    },
+    {
+      "name": "Player · Reload",
+      "path": "characters/player/reload",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_player_reload.png"
+    },
+    {
+      "name": "Player · Damage",
+      "path": "characters/player/damage",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_player_damage.png"
+    },
+    {
+      "name": "Player · Death",
+      "path": "characters/player/death",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_player_death.png"
+    },
+    {
+      "name": "Soldier · Idle",
+      "path": "characters/enemies/soldier/idle",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_soldier_idle.png"
+    },
+    {
+      "name": "Soldier · Run",
+      "path": "characters/enemies/soldier/run",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_soldier_run.png"
+    },
+    {
+      "name": "Soldier · Jump",
+      "path": "characters/enemies/soldier/jump",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_soldier_jump.png"
+    },
+    {
+      "name": "Soldier · Fall",
+      "path": "characters/enemies/soldier/fall",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_soldier_fall.png"
+    },
+    {
+      "name": "Soldier · Crouch",
+      "path": "characters/enemies/soldier/crouch",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_soldier_crouch.png"
+    },
+    {
+      "name": "Soldier · Shoot",
+      "path": "characters/enemies/soldier/shoot",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_soldier_shoot.png"
+    },
+    {
+      "name": "Soldier · Reload",
+      "path": "characters/enemies/soldier/reload",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_soldier_reload.png"
+    },
+    {
+      "name": "Soldier · Damage",
+      "path": "characters/enemies/soldier/damage",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_soldier_damage.png"
+    },
+    {
+      "name": "Soldier · Death",
+      "path": "characters/enemies/soldier/death",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_soldier_death.png"
+    },
+    {
+      "name": "Heavy · Idle",
+      "path": "characters/enemies/heavy/idle",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_heavy_idle.png"
+    },
+    {
+      "name": "Heavy · Run",
+      "path": "characters/enemies/heavy/run",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_heavy_run.png"
+    },
+    {
+      "name": "Heavy · Jump",
+      "path": "characters/enemies/heavy/jump",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_heavy_jump.png"
+    },
+    {
+      "name": "Heavy · Fall",
+      "path": "characters/enemies/heavy/fall",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_heavy_fall.png"
+    },
+    {
+      "name": "Heavy · Crouch",
+      "path": "characters/enemies/heavy/crouch",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_heavy_crouch.png"
+    },
+    {
+      "name": "Heavy · Shoot",
+      "path": "characters/enemies/heavy/shoot",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_heavy_shoot.png"
+    },
+    {
+      "name": "Heavy · Reload",
+      "path": "characters/enemies/heavy/reload",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_heavy_reload.png"
+    },
+    {
+      "name": "Heavy · Damage",
+      "path": "characters/enemies/heavy/damage",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_heavy_damage.png"
+    },
+    {
+      "name": "Heavy · Death",
+      "path": "characters/enemies/heavy/death",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_heavy_death.png"
+    },
+    {
+      "name": "Fast · Idle",
+      "path": "characters/enemies/fast/idle",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_fast_idle.png"
+    },
+    {
+      "name": "Fast · Run",
+      "path": "characters/enemies/fast/run",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_fast_run.png"
+    },
+    {
+      "name": "Fast · Jump",
+      "path": "characters/enemies/fast/jump",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_fast_jump.png"
+    },
+    {
+      "name": "Fast · Fall",
+      "path": "characters/enemies/fast/fall",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_fast_fall.png"
+    },
+    {
+      "name": "Fast · Crouch",
+      "path": "characters/enemies/fast/crouch",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_fast_crouch.png"
+    },
+    {
+      "name": "Fast · Shoot",
+      "path": "characters/enemies/fast/shoot",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_fast_shoot.png"
+    },
+    {
+      "name": "Fast · Reload",
+      "path": "characters/enemies/fast/reload",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_fast_reload.png"
+    },
+    {
+      "name": "Fast · Damage",
+      "path": "characters/enemies/fast/damage",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_fast_damage.png"
+    },
+    {
+      "name": "Fast · Death",
+      "path": "characters/enemies/fast/death",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_fast_death.png"
+    },
+    {
+      "name": "Robot · Idle",
+      "path": "characters/enemies/robot/idle",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_robot_idle.png"
+    },
+    {
+      "name": "Robot · Run",
+      "path": "characters/enemies/robot/run",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_robot_run.png"
+    },
+    {
+      "name": "Robot · Jump",
+      "path": "characters/enemies/robot/jump",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_robot_jump.png"
+    },
+    {
+      "name": "Robot · Fall",
+      "path": "characters/enemies/robot/fall",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_robot_fall.png"
+    },
+    {
+      "name": "Robot · Crouch",
+      "path": "characters/enemies/robot/crouch",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_robot_crouch.png"
+    },
+    {
+      "name": "Robot · Shoot",
+      "path": "characters/enemies/robot/shoot",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_robot_shoot.png"
+    },
+    {
+      "name": "Robot · Reload",
+      "path": "characters/enemies/robot/reload",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_robot_reload.png"
+    },
+    {
+      "name": "Robot · Damage",
+      "path": "characters/enemies/robot/damage",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_robot_damage.png"
+    },
+    {
+      "name": "Robot · Death",
+      "path": "characters/enemies/robot/death",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_robot_death.png"
+    },
+    {
+      "name": "Drone · Idle",
+      "path": "characters/enemies/drone/idle",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_drone_idle.png"
+    },
+    {
+      "name": "Drone · Run",
+      "path": "characters/enemies/drone/run",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_drone_run.png"
+    },
+    {
+      "name": "Drone · Jump",
+      "path": "characters/enemies/drone/jump",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_drone_jump.png"
+    },
+    {
+      "name": "Drone · Fall",
+      "path": "characters/enemies/drone/fall",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_drone_fall.png"
+    },
+    {
+      "name": "Drone · Crouch",
+      "path": "characters/enemies/drone/crouch",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_drone_crouch.png"
+    },
+    {
+      "name": "Drone · Shoot",
+      "path": "characters/enemies/drone/shoot",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_drone_shoot.png"
+    },
+    {
+      "name": "Drone · Reload",
+      "path": "characters/enemies/drone/reload",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_drone_reload.png"
+    },
+    {
+      "name": "Drone · Damage",
+      "path": "characters/enemies/drone/damage",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_drone_damage.png"
+    },
+    {
+      "name": "Drone · Death",
+      "path": "characters/enemies/drone/death",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_drone_death.png"
+    },
+    {
+      "name": "Boss · Idle",
+      "path": "characters/enemies/boss/idle",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 4,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_boss_idle.png"
+    },
+    {
+      "name": "Boss · Run",
+      "path": "characters/enemies/boss/run",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_boss_run.png"
+    },
+    {
+      "name": "Boss · Jump",
+      "path": "characters/enemies/boss/jump",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_boss_jump.png"
+    },
+    {
+      "name": "Boss · Fall",
+      "path": "characters/enemies/boss/fall",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 2,
+      "fps": 5,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_boss_fall.png"
+    },
+    {
+      "name": "Boss · Crouch",
+      "path": "characters/enemies/boss/crouch",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 2,
+      "fps": 4,
+      "loop": true,
+      "sheet": "spritesheets/characters_enemies_boss_crouch.png"
+    },
+    {
+      "name": "Boss · Shoot",
+      "path": "characters/enemies/boss/shoot",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 3,
+      "fps": 14,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_boss_shoot.png"
+    },
+    {
+      "name": "Boss · Reload",
+      "path": "characters/enemies/boss/reload",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 5,
+      "fps": 8,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_boss_reload.png"
+    },
+    {
+      "name": "Boss · Damage",
+      "path": "characters/enemies/boss/damage",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 2,
+      "fps": 10,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_boss_damage.png"
+    },
+    {
+      "name": "Boss · Death",
+      "path": "characters/enemies/boss/death",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 6,
+      "fps": 9,
+      "loop": false,
+      "sheet": "spritesheets/characters_enemies_boss_death.png"
+    },
+    {
+      "name": "Assault Rifle",
+      "path": "weapons/assault_rifle",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_assault_rifle.png"
+    },
+    {
+      "name": "Submachine Gun",
+      "path": "weapons/submachine_gun",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_submachine_gun.png"
+    },
+    {
+      "name": "Shotgun",
+      "path": "weapons/shotgun",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_shotgun.png"
+    },
+    {
+      "name": "Sniper",
+      "path": "weapons/sniper",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_sniper.png"
+    },
+    {
+      "name": "Light Machine Gun",
+      "path": "weapons/light_machine_gun",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_light_machine_gun.png"
+    },
+    {
+      "name": "Laser",
+      "path": "weapons/laser",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_laser.png"
+    },
+    {
+      "name": "Plasma Gun",
+      "path": "weapons/plasma_gun",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_plasma_gun.png"
+    },
+    {
+      "name": "Rocket Launcher",
+      "path": "weapons/rocket_launcher",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_rocket_launcher.png"
+    },
+    {
+      "name": "Energy Cannon",
+      "path": "weapons/energy_cannon",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_energy_cannon.png"
+    },
+    {
+      "name": "Pistol",
+      "path": "weapons/pistol",
+      "frameWidth": 36,
+      "frameHeight": 16,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/weapons_pistol.png"
+    },
+    {
+      "name": "Bullet",
+      "path": "projectiles/bullet",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_bullet.png"
+    },
+    {
+      "name": "Heavy Projectile",
+      "path": "projectiles/heavy_projectile",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_heavy_projectile.png"
+    },
+    {
+      "name": "Shotgun Pellet",
+      "path": "projectiles/shotgun_pellet",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_shotgun_pellet.png"
+    },
+    {
+      "name": "Laser Beam",
+      "path": "projectiles/laser_beam",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_laser_beam.png"
+    },
+    {
+      "name": "Plasma Orb",
+      "path": "projectiles/plasma_orb",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_plasma_orb.png"
+    },
+    {
+      "name": "Rocket",
+      "path": "projectiles/rocket",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_rocket.png"
+    },
+    {
+      "name": "Explosive",
+      "path": "projectiles/explosive",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/projectiles_explosive.png"
+    },
+    {
+      "name": "Explosion",
+      "path": "effects/explosion",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 5,
+      "fps": 12,
+      "loop": false,
+      "sheet": "spritesheets/effects_explosion.png"
+    },
+    {
+      "name": "Muzzle Flash",
+      "path": "effects/muzzle_flash",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 5,
+      "fps": 12,
+      "loop": false,
+      "sheet": "spritesheets/effects_muzzle_flash.png"
+    },
+    {
+      "name": "Impact",
+      "path": "effects/impact",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 5,
+      "fps": 12,
+      "loop": false,
+      "sheet": "spritesheets/effects_impact.png"
+    },
+    {
+      "name": "Energy Burst",
+      "path": "effects/energy_burst",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 5,
+      "fps": 12,
+      "loop": false,
+      "sheet": "spritesheets/effects_energy_burst.png"
+    },
+    {
+      "name": "Smoke",
+      "path": "effects/smoke",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 5,
+      "fps": 12,
+      "loop": false,
+      "sheet": "spritesheets/effects_smoke.png"
+    },
+    {
+      "name": "Destruction",
+      "path": "effects/destruction",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 5,
+      "fps": 12,
+      "loop": false,
+      "sheet": "spritesheets/effects_destruction.png"
+    },
+    {
+      "name": "Ground",
+      "path": "environment/tiles/ground",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_tiles_ground.png"
+    },
+    {
+      "name": "Stone Platform",
+      "path": "environment/platforms/stone_platform",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_platforms_stone_platform.png"
+    },
+    {
+      "name": "Metal Platform",
+      "path": "environment/platforms/metal_platform",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_platforms_metal_platform.png"
+    },
+    {
+      "name": "Industrial Wall",
+      "path": "environment/tiles/industrial_wall",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_tiles_industrial_wall.png"
+    },
+    {
+      "name": "Crate",
+      "path": "environment/objects/crate",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_crate.png"
+    },
+    {
+      "name": "Barrel",
+      "path": "environment/objects/barrel",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_barrel.png"
+    },
+    {
+      "name": "Ladder",
+      "path": "environment/objects/ladder",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_ladder.png"
+    },
+    {
+      "name": "Hazard",
+      "path": "environment/objects/hazard",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_hazard.png"
+    },
+    {
+      "name": "Breakable",
+      "path": "environment/objects/breakable",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_breakable.png"
+    },
+    {
+      "name": "Door",
+      "path": "environment/objects/door",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_door.png"
+    },
+    {
+      "name": "Pipe",
+      "path": "environment/objects/pipe",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_pipe.png"
+    },
+    {
+      "name": "Machinery",
+      "path": "environment/objects/machinery",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_machinery.png"
+    },
+    {
+      "name": "Elevator",
+      "path": "environment/objects/elevator",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_objects_elevator.png"
+    },
+    {
+      "name": "Background",
+      "path": "environment/backgrounds/background",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frameCount": 1,
+      "fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/environment_backgrounds_background.png"
+    }
+  ]
+}
