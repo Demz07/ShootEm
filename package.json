@@ -1,0 +1,17 @@
+{
+  "name": "shootem-pixel-frontier",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-assets.js",
+    "test": "node scripts/test-assets.js && node scripts/test-ui.js && node --experimental-vm-modules scripts/test-multiplayer.js",
+    "showcase": "node scripts/showcase.js",
+    "bundle:network": "esbuild node_modules/trystero/src/torrent.js --bundle --format=esm --minify --legal-comments=inline --outfile=js/vendor/trystero-torrent.js"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "esbuild": "^0.25.12",
+    "jsdom": "^26.1.0",
+    "trystero": "^0.22.0"
+  }
+}
